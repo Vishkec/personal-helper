@@ -1,0 +1,6 @@
+/* Keep tracker navigation visible on tablets and smaller laptop windows. */
+@media (min-width:701px) and (max-width:900px){
+  .app aside{transform:none!important;z-index:10}
+  .app main{margin-left:245px!important;width:calc(100% - 245px)!important}
+  .app .content{padding-left:24px;padding-right:24px}
+}
