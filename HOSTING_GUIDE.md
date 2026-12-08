@@ -10,6 +10,13 @@ This app is ready to be connected to Supabase and deployed to Vercel.
 4. In **Authentication > Providers**, enable Email.
 5. In **Connect**, copy the Project URL and the public publishable (or anon) key.
 
+### Optional: Google sign-in
+
+1. In Supabase, open **Authentication > Providers > Google** and enable it.
+2. Create a Google OAuth web client in Google Cloud Console. Add the **Callback URL** shown by Supabase to Google’s authorized redirect URIs.
+3. Copy the Google client ID and client secret back into the Google provider fields in Supabase and save.
+4. In Supabase **Authentication > URL Configuration**, add your Vercel URL (for example `https://personal-helper1.vercel.app`) to Redirect URLs.
+
 Never share the `service_role` key. It must never be placed in this app.
 
 ## 2. Connect this project locally
