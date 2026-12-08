@@ -17,6 +17,12 @@ This app is ready to be connected to Supabase and deployed to Vercel.
 3. Copy the Google client ID and client secret back into the Google provider fields in Supabase and save.
 4. In Supabase **Authentication > URL Configuration**, add your Vercel URL (for example `https://personal-helper1.vercel.app`) to Redirect URLs.
 
+### Password recovery by OTP
+
+1. In Supabase **Authentication > Email Templates**, edit the **Magic Link** template.
+2. Replace the confirmation link with `{{ .Token }}` so Supabase emails a code users can type into the app.
+3. Use the app's **Forgot password? Use OTP** link. The OTP signs the user in securely, then the app saves the new password.
+
 Never share the `service_role` key. It must never be placed in this app.
 
 ## 2. Connect this project locally
