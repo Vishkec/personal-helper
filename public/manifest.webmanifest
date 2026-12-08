@@ -1,0 +1,9 @@
+{
+  "name": "Vishnu's Personal Helper",
+  "short_name": "Personal Helper",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121627",
+  "theme_color": "#5f5bda",
+  "icons": [{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}

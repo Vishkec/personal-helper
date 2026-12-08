@@ -1,0 +1,34 @@
+# Free hosting setup
+
+This app is ready to be connected to Supabase and deployed to Vercel.
+
+## 1. Create the free Supabase project
+
+1. Create an account at https://supabase.com.
+2. Create a new project and keep the generated database password safe.
+3. In **SQL Editor**, run `supabase/schema.sql` from this project. It creates private cloud storage for expenses, habits, and To Do.
+4. In **Authentication > Providers**, enable Email.
+5. In **Connect**, copy the Project URL and the public publishable (or anon) key.
+
+Never share the `service_role` key. It must never be placed in this app.
+
+## 2. Connect this project locally
+
+1. Copy `.env.example` to `.env.local`.
+2. Paste the Project URL and public key.
+3. Restart the local server.
+
+## 3. Deploy free on Vercel
+
+1. Create a GitHub account, then upload this project to a private GitHub repository.
+2. Create a Vercel account at https://vercel.com and import that repository.
+3. In Vercel's Environment Variables, add the same two `VITE_SUPABASE_*` values for Production, Preview, and Development.
+4. Click Deploy. Vercel gives you a permanent HTTPS URL.
+5. Add that HTTPS URL in Supabase under **Authentication > URL Configuration > Redirect URLs**.
+
+## Notes
+
+- The current local browser backup remains as a fallback.
+- After you sign in, expenses, habits, and To Do sync to your account. Keep using the same email on every device.
+- On a phone, open the deployed HTTPS site and use **Add to Home Screen** / **Install app** in the browser menu.
+- Use the same login on phone and laptop to keep data in sync.

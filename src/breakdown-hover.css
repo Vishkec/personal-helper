@@ -1,0 +1,15 @@
+.breakdown .breakdown-body{display:flex;align-items:center;justify-content:flex-start;gap:52px;margin-top:23px;padding:8px 7%}
+.breakdown .donut{cursor:crosshair}
+.breakdown .breakdown-body ul{margin:0}
+.breakdown .breakdown-body li{cursor:pointer;border-radius:7px;padding:2px 7px;transition:background .16s ease}
+.breakdown .breakdown-body li:hover{background:#ffffff12}
+.breakdown-details{margin:12px 7% 0;padding:13px 15px;border:1px solid #3a4058;border-radius:11px;background:#171b2b;box-shadow:0 8px 18px #0002}
+.breakdown-details>div{display:flex;align-items:center;gap:8px;font-size:12px}
+.breakdown-details>div span{width:8px;height:8px;border-radius:50%}
+.breakdown-details>div small{margin-left:auto;color:#9da2ba;font-size:10px}
+.breakdown-details ul{list-style:none;padding:0;margin:8px 0 0;max-height:150px;overflow:auto}
+.breakdown-details li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:7px 0;border-top:1px solid #30364c;color:#e8eaff;font-size:11px}
+.breakdown-details li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.breakdown-details li b{color:#f6c782;font-size:11px}
+.breakdown-details time{color:#9da2ba;font-size:10px;min-width:40px;text-align:right}
+@media(max-width:600px){.breakdown .breakdown-body{gap:14px;padding:8px 0}.breakdown .donut{width:128px;height:128px}.breakdown-details{margin-left:0;margin-right:0}}
