@@ -1,5 +1,6 @@
 .cloud-account{position:absolute;z-index:3;top:22px;right:26px;display:flex;align-items:center;gap:10px;color:#5d5e78;font:600 12px Inter,system-ui,sans-serif}
 .cloud-account button,.auth-switch{border:0;background:#ffffffa8;color:#5953aa;border-radius:9px;padding:9px 12px;font:700 12px Inter,system-ui,sans-serif;cursor:pointer}
+.sync-warning{padding:9px 12px;border-radius:9px;background:#fff4d7;color:#8b6216}
 .auth-modal{position:fixed;z-index:30;inset:0;display:grid;place-items:center;padding:20px;background:#090b16bd}
 .auth-modal form{position:relative;width:min(400px,100%);padding:30px;border-radius:18px;background:#202437;color:#fff;box-shadow:0 24px 70px #0008}
 .auth-modal h2{font-size:22px;margin:4px 0 8px}.auth-modal form>p{margin-bottom:18px}.auth-modal label{color:#aeb3c7}.auth-modal input{background:#171b2b;color:#fff;border-color:#3a4058}.auth-close{position:absolute;top:10px;right:12px;border:0;background:transparent;color:#c5c9dc;font-size:24px;cursor:pointer}.auth-message{display:block;margin:8px 0;color:#f4bc79;line-height:1.4}.auth-switch{display:block;margin:12px auto 0;background:transparent;color:#abaaff}
